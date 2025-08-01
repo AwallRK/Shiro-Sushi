@@ -1,0 +1,11 @@
+[
+    {
+      "id": 1,
+      "username": "superadmin",
+      "email": "admin1@mail.com",
+      "password": "12345",
+      "role": "admin",
+      "phoneNumber": "084125111",
+      "address": "Jl. Pati"
+    }
+  ]

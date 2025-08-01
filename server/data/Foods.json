@@ -1,0 +1,200 @@
+[
+    {
+      "id": 1,
+      "name": "Baby Octopus Blackpepper",
+      "description": "Baby Octopus yang dibuat dengan saus blackpepper",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/cad3fde8d034c368/680x482cq70/baby-octopus-black-pepper-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "Carrot Salad",
+      "description": "Carrot salad with Tuna Mayonnaise",
+      "price": 20000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/3a8bfa1e6e0078ed/680x482cq70/simple-salad-wortel-tuna-mayonnaise-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 3,
+      "name": "Sashimi Salmon",
+      "description": "Sashimi itu terkenal dengan olahan ikan yang di makan mentah. yummi buat selingan makan siang.",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/5cbdfa2fdb3b9d9f/680x482cq70/sashimi-salmon-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 2
+    },
+    {
+      "id": 4,
+      "name": "Salmon belly sashimi",
+      "description": "Sashimi yang terbuat dari belly salmon spesial",
+      "price": 120000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/c00ee907551905b8/680x482cq70/salmon-belly-sashimi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 2
+    },
+    {
+      "id": 5,
+      "name": "Tuna Gunkan",
+      "description": "Gunkan yang terbuat dari daging ikan tuna lezaat.",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/e3a4bb28b5ffaee3/680x482cq70/gunkan-tuna-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 3
+    },
+    {
+      "id": 6,
+      "name": "Spicy tuna gunkan maki",
+      "description": "Sashimi yang terbuat dari belly salmon spesial ditambah spicy flavour",
+      "price": 120000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/0eb59b54a886e685/680x482cq70/spicy-tuna-gunkan-maki-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 3
+    },
+    {
+      "id": 7,
+      "name": "Tuna sushi mozarella",
+      "description": "Sushi dengan baluran mozarella cheese dan tuna meat",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d18fef02177a7a49/680x482cq70/tuna-sushi-mozarella-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 4
+    },
+    {
+      "id": 8,
+      "name": "Tempe Sushi",
+      "description": "Perpaduan kuliner Indonesia dengan Japanese style",
+      "price": 80000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/701bb3be3427a39d/680x482cq70/spicy-sambal-trancam-tempe-sushi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 4
+    },
+    {
+      "id": 9,
+      "name": "Tamago Nigiri",
+      "description": "Nigiri dengan balutan tamago yang lembut dan yummy",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/e0da6df0976f9381/680x482cq70/tamago-nigiri-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 5
+    },
+    {
+      "id": 10,
+      "name": "Salmon Nigiri Sushi",
+      "description": "Nigiri yang terbalut oleh daging salmon",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/b6250c4e75235848/680x482cq70/salmon-nigiri-sushi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 5
+    },
+    {
+      "id": 11,
+      "name": "Yaki Udon",
+      "description": "Udon dengan balutan daging segar",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/fd013ed1f3c686d3/680x482cq70/yaki-udon-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 6
+    },
+    {
+      "id": 12,
+      "name": "Gyudon (Beef Bowl)",
+      "description": "Bowl dengan nasi dan topping beef teriyaki yang yahut",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/73a964edc44b3df7/680x482cq70/gyudon-beef-bowl-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 6
+    },
+    {
+      "id": 13,
+      "name": "Gyoza",
+      "description": "Gyoza dengan saus sambal yang gurih",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/6877a64bc2bc07ee/680x482cq70/gyoza-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 7
+    },
+    {
+      "id": 14,
+      "name": "Chicken Katsu",
+      "description": "Ayam juicy cocok di makan dengan kare jepang anak -anak doyan",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/fb034ba709ecf427/680x482cq70/ayam-katsu-juicy-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 7
+    },
+    {
+      "id": 15,
+      "name": "Grill Salmon Oriental",
+      "description": "Grill Salmon dengan tambahan kentang",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/7a854031ff85f91c/680x482cq70/grill-salmon-oriental-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 8
+    },
+    {
+      "id": 16,
+      "name": "Grill lobster tail",
+      "description": "lobster bakar yang dibalur dengan mozzarella chese",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/3d4c74f49c1e8e25/680x482cq70/grill-lobster-tail-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 8
+    },
+    {
+      "id": 17,
+      "name": "Bento Chicken Katsu",
+      "description": "bento lengkap dengan daging ayam",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/901754258f07979f/680x482cq70/bento-chicken-katsu-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 9
+    },
+    {
+      "id": 18,
+      "name": "Omurice",
+      "description": " makanan Jepang berupa nasi putih yang digoreng bersama saus tomat dan dibungkus oleh telur goreng omelet",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/9061423b0c5647fa/680x482cq70/omurice-omelette-rice-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 9
+    },
+    {
+      "id": 19,
+      "name": "Strawberry Ice Cream",
+      "description": "Ice cream yang terbuat dari strawberry asli",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/5930cd7231803f37/680x482cq70/ice-cream-strawberry-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 10
+    },
+    {
+      "id": 20,
+      "name": "Cheese Pudding",
+      "description": "pudding dengan baluran cheese yang lezat",
+      "price": 18000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d8af74cceee81614/680x482cq70/cheese-pudding-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 10
+    },
+    {
+      "id": 21,
+      "name": "Green Tea Dalgona",
+      "description": "minuman yang dibuat dengan mencampurkan matcha instan, gula, dan air panas dengan jumlah perbandingan yang sama",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/9686ce025c3e194c/680x482cq70/dalgona-matcha-green-tea-dalgona-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 11
+    },
+    {
+      "id": 22,
+      "name": "Mojito",
+      "description": "Mojito adalah sebuah minuman beralkohol khas Kuba",
+      "price": 18000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d2fab90e7fad0ba7/680x482cq70/mojito-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 11
+    }
+  ]

@@ -1,0 +1,112 @@
+[
+    {
+      "id": 1,
+      "itemId": 1,
+      "name": "700 g baby octopus,2 buah jagung manis, 1 siung bawang bombay, 11 butir bawang merah, 7 butir bawang putih, 2 ruas jahe, 1 sdt lada hitam"
+    },
+    {
+      "id": 2,
+      "itemId": 2,
+      "name": "1 buah wortel besar, 1/2 kaleng tuna, 1 sdm mayonnaise, 1 sdt kecap shoyu, 1 sdt gula, sejumput garam dan lada secukupnya kacang wijen"
+    },
+    {
+      "id": 3,
+      "itemId": 3,
+      "name": "200 gr ikan salmon, fillet buang tulang dan kulitnya, pilih norwegian salmon, jangan yg frozen ya. pilih yang fresh, 1 bh jeruk lemon,peras air nya, 2 sdm kecap asin pasta wasabi."
+    },
+    {
+      "id": 4,
+      "itemId": 4,
+      "name": "200 gr ikan salmon, fillet buang tulang dan kulitnya, pilih norwegian salmon, jangan yg frozen ya. pilih yang fresh, 1 bh jeruk lemon,peras air nya, 2 sdm kecap asin pasta wasabi."
+    },
+    {
+      "id": 5,
+      "itemId": 5,
+      "name": "6 sendok makan nasi putih, 1 sendok teh cuka, secukupnya gula, secukupnya garam, 1 lembar nori, kaleng tuna, unsalted butter/margarin"
+    },
+    {
+      "id": 6,
+      "itemId": 6,
+      "name": "150 gr beras, 1/2 sdt cuka, 1/2 sdt gula pasir, 1 sachet tepung agar - agar khusus nasi, Isi: 1/2 tuna kaleng, Saus Sambal, Lada hitam, Cabe bubuk, Bubuk bawang putih, Mayonnaise, 2 lembar Nori sheet"
+    },
+    {
+      "id": 7,
+      "itemId": 7,
+      "name": "1 lembar nori sushi, 1/2 kaleng tuna/daging giling/prohe apa aja sesuai selera, Sesuai selera mayonaise, Secukupnya mozarella, 1 sdm nori utk taburan, 2 centong nasi hangat, 1 sdt minyak wijen, Sejumput garam"
+    },
+    {
+      "id": 8,
+      "itemId": 8,
+      "name": "SUSHI: 1 piring nasi, 2 lembar nori (original), SAMBAL TEMPE: 1 pak tempe, 3 cabai merah besar, 3 cabai rawit, 3 siung bwg merah, 2 siung bwg putih"
+    },
+    {
+      "id": 9,
+      "itemId": 9,
+      "name": "2 butir telur ayam, 1/2 sdt kecap asin, 1/2 sdt gula pasir, Lembaran nori (mama suka), 💮 Campuran nasi : 1 piring nasi hangat, 1 sdm minyak wijen, 1 sdm kecap asin, 1 lembar nori di potong² kecil"
+    },
+    {
+      "id": 10,
+      "itemId": 10,
+      "name": "4 centong nasi pulen, 1 sdm cuka makan, Sedikit garam, 1 iris salmon, 1 sdm mayonais, 1 butir telur, 3 sdm abon #opsional Cocolan, 3 sdm kecap asin kokkiman"
+    },
+    {
+      "id": 11,
+      "itemId": 11,
+      "name": "5 pack udon, 2 butir telur, kocok lepas, 1 bungkus jamur shimeji coklat (bs shimeji putih/jamur kuping), 1 buah wortel, potong korek, 2 bonggol pokcoy, potong2, 5 lembar sawi putih, potong2, 1/4 butir kol/kubis, 3 butir cabe merah keriting (boleh pakai cabe rawit)"
+    },
+    {
+      "id": 12,
+      "itemId": 12,
+      "name": "4 centong nasi pulen, 1 sdm cuka makan, Sedikit garam, 1 iris salmon, 1 sdm mayonais, 1 butir telur, 3 sdm abon #opsional Cocolan, 3 sdm kecap asin kokkiman"
+    },
+    {
+      "id": 13,
+      "itemId": 13,
+      "name": "200 gr ayam cincang, 6 lembar kol, cincang, 2 batang daun bawang, cincang, 1 sdm tepung maizena, 1 sdt garam, 1 sdt gula, 1 sdt kaldu jamur, 1/2 sdt merica, 1 sdt minyak wijen, 1 sdt saus tiram, 1 sdt kecap asin, Kulit sioma/dimsum"
+    },
+    {
+      "id": 14,
+      "itemId": 14,
+      "name": "250 g dada ayam fillet, 1 sdm oyster sauce(saus tiram), secukupnya Kaldu jamur, secukupnya Lada putih, 1 sdt minyak wijen, 1 sdm soy sauce(kecap jepang) kikkoman secukupnya Garam, 2 buah telur, kocok lepas, Secukupnya Tepung terigu (untuk coating), secukupnya Bread crumbs"
+    },
+    {
+      "id": 15,
+      "itemId": 15,
+      "name": "2 buah Salmon fillet, Secukupnya Garam, Secukupnya Merica bubuk, Sedikit Olive oil untuk memanggang"
+    },
+    {
+      "id": 16,
+      "itemId": 16,
+      "name": "2 ekor lobster, 3 batang daun coriander (ketumbar), 1 sdt rosemarry kering, 1 sdm pasta bawang putih, 1 sdt bubuk cabe (optional), 3 sdm butter cair, 1 buah lemon, 1 sdt pasta jahe, Secukupnya garam, Secukupnya lada hitam bubuk"
+    },
+    {
+      "id": 17,
+      "itemId": 17,
+      "name": "250 gram Ayam fillet, potong sesuai selera dan pipihkan, 3 siung Bawang putih, haluskan, 1/2 sdt garam, 1/2 sdt Lada bubuk, 1 bungkus Tepung serba guna, secukupnya Air, 1 butir telur, 250 gram Tepung panir"
+    },
+    {
+      "id": 18,
+      "itemId": 18,
+      "name": "2 centong nasi, 1 sdm margarin, 1 genggam jagung pipil sudah di rebus, 1 batang wortel sudah di rebus, 1 batang sosis ayam, 2 sdm kornet sapi, 1/2 sdm kecap asin, 1 sdm kecap manis, 2 siung bawang putih cincang, Sejumput garam"
+    },  
+    {
+      "id": 19,
+      "itemId": 19,
+      "name": "200 g strawberry, 150 g whipped cream bubuk, 300 g air/susu cair"
+    },
+    {
+      "id": 20,
+      "itemId": 20,
+      "name": "70 gr Keju cheddar parut, 700 ml susu cair, 1 bungkus agar2 plain, 2 butir kuning telur, 150 gr gula pasir, 1/4 sdt garam, Vanili"
+    },
+    {
+      "id": 21,
+      "itemId": 21,
+      "name": "1 sachet bubuk greentea/matcha (2 sdm), 2 sdm gula, 2 sdm air panas, secukupnya whip cream, susu, secukupnya es batu, mixer/whisk"
+    },
+    {
+      "id": 22,
+      "itemId": 22,
+      "name": "1 botol sprite, 1 buah lemon,  Secukupnya daun mint, Secukupnya es batu"
+    }
+  ]

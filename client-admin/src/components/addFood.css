@@ -1,0 +1,97 @@
+.details {
+    position: relative;
+    width: 150%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-gap: 30px;
+}
+
+.details .board {
+    position: relative;
+    display: grid;
+    min-height: 500px;
+    background: var(--white);
+    padding: 20px;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+}
+
+.details .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.cardHeader h2 {
+    font-weight: 600;
+    color: var(--green);
+    margin-bottom: 50px;
+}
+
+.cardHeader .btn {
+    position: relative;
+    padding: 5px 10px;
+    background: var(--green);
+    text-decoration: none;
+    color: var(--white);
+    border-radius: 6px;
+}
+
+.reg-form {
+    background: #fff;
+    box-sizing: border-box;
+    box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.4);
+    font-family: sans-serif;
+    margin: 15px auto;
+    padding: 15px;
+    width: 600px;
+    border-radius: 10px;
+}
+
+.form-heading {
+    font-family: sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.field-row {
+    position: relative;
+    width: 100%;
+    margin-left: 70px;
+}
+
+.form-label {
+    display: inline-block;
+    font-size: 16px;
+    margin: 0 5px 5px 0;
+    text-align: right;
+    width: 100px;
+}
+
+.field {
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    display: inline-block;
+    font-size: 16px;
+    padding: 10px;
+    margin-bottom: 15px;
+    width: 240px;
+}
+
+.field.field-short {
+    width: 70px;
+}
+
+.form-button {
+    background: var(--green);
+    border: none;
+    border-radius: 0;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+    margin-top: 10px;
+}

@@ -1,0 +1,13 @@
+[
+    { "id": 1, "category": "Appetizer" },
+    { "id": 2, "category": "Sashimi" },
+    { "id": 3, "category": "Gunkan" },
+    { "id": 4, "category": "Makimono" },
+    { "id": 5, "category": "Nigiri" },
+    { "id": 6, "category": "Rice & Noodle" },
+    { "id": 7, "category": "Fried" },
+    { "id": 8, "category": "Grill" },
+    { "id": 9, "category": "Bento" },
+    { "id": 10, "category": "Dessert" },
+    { "id": 11, "category": "Drink" }
+  ]

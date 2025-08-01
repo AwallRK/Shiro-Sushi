@@ -1,0 +1,338 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "superadmin",
+      "email": "admin1@mail.com",
+      "password": "12345",
+      "role": "admin",
+      "phoneNumber": "084125111",
+      "address": "Jl. Pati"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Baby Octopus Blackpepper",
+      "description": "Baby Octopus yang dibuat dengan saus blackpepper",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/cad3fde8d034c368/680x482cq70/baby-octopus-black-pepper-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 2,
+      "name": "Carrot Salad",
+      "description": "Carrot salad with Tuna Mayonnaise",
+      "price": 20000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/3a8bfa1e6e0078ed/680x482cq70/simple-salad-wortel-tuna-mayonnaise-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 3,
+      "name": "Sashimi Salmon",
+      "description": "Sashimi itu terkenal dengan olahan ikan yang di makan mentah. yummi buat selingan makan siang.",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/5cbdfa2fdb3b9d9f/680x482cq70/sashimi-salmon-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 4,
+      "name": "Salmon belly sashimi",
+      "description": "Sashimi yang terbuat dari belly salmon spesial",
+      "price": 120000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/c00ee907551905b8/680x482cq70/salmon-belly-sashimi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 5,
+      "name": "Tuna Gunkan",
+      "description": "Gunkan yang terbuat dari daging ikan tuna lezaat.",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/e3a4bb28b5ffaee3/680x482cq70/gunkan-tuna-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 6,
+      "name": "Spicy tuna gunkan maki",
+      "description": "Sashimi yang terbuat dari belly salmon spesial ditambah spicy flavour",
+      "price": 120000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/0eb59b54a886e685/680x482cq70/spicy-tuna-gunkan-maki-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 7,
+      "name": "Tuna sushi mozarella",
+      "description": "Sushi dengan baluran mozarella cheese dan tuna meat",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d18fef02177a7a49/680x482cq70/tuna-sushi-mozarella-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 8,
+      "name": "Tempe Sushi",
+      "description": "Perpaduan kuliner Indonesia dengan Japanese style",
+      "price": 80000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/701bb3be3427a39d/680x482cq70/spicy-sambal-trancam-tempe-sushi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 9,
+      "name": "Tamago Nigiri",
+      "description": "Nigiri dengan balutan tamago yang lembut dan yummy",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/e0da6df0976f9381/680x482cq70/tamago-nigiri-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 10,
+      "name": "Salmon Nigiri Sushi",
+      "description": "Nigiri yang terbalut oleh daging salmon",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/b6250c4e75235848/680x482cq70/salmon-nigiri-sushi-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 11,
+      "name": "Yaki Udon",
+      "description": "Udon dengan balutan daging segar",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/fd013ed1f3c686d3/680x482cq70/yaki-udon-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 12,
+      "name": "Gyudon (Beef Bowl)",
+      "description": "Bowl dengan nasi dan topping beef teriyaki yang yahut",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/73a964edc44b3df7/680x482cq70/gyudon-beef-bowl-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 13,
+      "name": "Gyoza",
+      "description": "Gyoza dengan saus sambal yang gurih",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/6877a64bc2bc07ee/680x482cq70/gyoza-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 14,
+      "name": "Chicken Katsu",
+      "description": "Ayam juicy cocok di makan dengan kare jepang anak -anak doyan",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/fb034ba709ecf427/680x482cq70/ayam-katsu-juicy-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 15,
+      "name": "Grill Salmon Oriental",
+      "description": "Grill Salmon dengan tambahan kentang",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/7a854031ff85f91c/680x482cq70/grill-salmon-oriental-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 16,
+      "name": "Grill lobster tail",
+      "description": "lobster bakar yang dibalur dengan mozzarella chese",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/3d4c74f49c1e8e25/680x482cq70/grill-lobster-tail-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 17,
+      "name": "Bento Chicken Katsu",
+      "description": "bento lengkap dengan daging ayam",
+      "price": 100000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/901754258f07979f/680x482cq70/bento-chicken-katsu-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 18,
+      "name": "Omurice",
+      "description": " makanan Jepang berupa nasi putih yang digoreng bersama saus tomat dan dibungkus oleh telur goreng omelet",
+      "price": 180000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/9061423b0c5647fa/680x482cq70/omurice-omelette-rice-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 19,
+      "name": "Strawberry Ice Cream",
+      "description": "Ice cream yang terbuat dari strawberry asli",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/5930cd7231803f37/680x482cq70/ice-cream-strawberry-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 20,
+      "name": "Cheese Pudding",
+      "description": "pudding dengan baluran cheese yang lezat",
+      "price": 18000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d8af74cceee81614/680x482cq70/cheese-pudding-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 21,
+      "name": "Green Tea Dalgona",
+      "description": "minuman yang dibuat dengan mencampurkan matcha instan, gula, dan air panas dengan jumlah perbandingan yang sama",
+      "price": 50000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/9686ce025c3e194c/680x482cq70/dalgona-matcha-green-tea-dalgona-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    },
+    {
+      "id": 22,
+      "name": "Mojito",
+      "description": "Mojito adalah sebuah minuman beralkohol khas Kuba",
+      "price": 18000,
+      "imgUrl": "https://img-global.cpcdn.com/recipes/d2fab90e7fad0ba7/680x482cq70/mojito-foto-resep-utama.webp",
+      "authorId": 1,
+      "categoryId": 1
+    }
+  ],
+  "categories": [
+    { "id": 1, "category": "Appetizer" },
+    { "id": 2, "category": "Sashimi" },
+    { "id": 3, "category": "Gunkan" },
+    { "id": 4, "category": "Makimono" },
+    { "id": 5, "category": "Nigiri" },
+    { "id": 6, "category": "Rice & Noodle" },
+    { "id": 7, "category": "Fried" },
+    { "id": 8, "category": "Grill" },
+    { "id": 9, "category": "Bento" },
+    { "id": 10, "category": "Dessert" },
+    { "id": 11, "category": "Drink" }
+  ],
+  "ingredients": [
+    {
+      "id": 1,
+      "itemId": 1,
+      "name": "700 g baby octopus,2 buah jagung manis, 1 siung bawang bombay, 11 butir bawang merah, 7 butir bawang putih, 2 ruas jahe, 1 sdt lada hitam"
+    },
+    {
+      "id": 2,
+      "itemId": 2,
+      "name": "1 buah wortel besar, 1/2 kaleng tuna, 1 sdm mayonnaise, 1 sdt kecap shoyu, 1 sdt gula, sejumput garam dan lada secukupnya kacang wijen"
+    },
+    {
+      "id": 3,
+      "itemId": 3,
+      "name": "200 gr ikan salmon, fillet buang tulang dan kulitnya, pilih norwegian salmon, jangan yg frozen ya. pilih yang fresh, 1 bh jeruk lemon,peras air nya, 2 sdm kecap asin pasta wasabi."
+    },
+    {
+      "id": 4,
+      "itemId": 4,
+      "name": "200 gr ikan salmon, fillet buang tulang dan kulitnya, pilih norwegian salmon, jangan yg frozen ya. pilih yang fresh, 1 bh jeruk lemon,peras air nya, 2 sdm kecap asin pasta wasabi."
+    },
+    {
+      "id": 5,
+      "itemId": 5,
+      "name": "6 sendok makan nasi putih, 1 sendok teh cuka, secukupnya gula, secukupnya garam, 1 lembar nori, kaleng tuna, unsalted butter/margarin"
+    },
+    {
+      "id": 6,
+      "itemId": 6,
+      "name": "150 gr beras, 1/2 sdt cuka, 1/2 sdt gula pasir, 1 sachet tepung agar - agar khusus nasi, Isi: 1/2 tuna kaleng, Saus Sambal, Lada hitam, Cabe bubuk, Bubuk bawang putih, Mayonnaise, 2 lembar Nori sheet"
+    },
+    {
+      "id": 7,
+      "itemId": 7,
+      "name": "1 lembar nori sushi, 1/2 kaleng tuna/daging giling/prohe apa aja sesuai selera, Sesuai selera mayonaise, Secukupnya mozarella, 1 sdm nori utk taburan, 2 centong nasi hangat, 1 sdt minyak wijen, Sejumput garam"
+    },
+    {
+      "id": 8,
+      "itemId": 8,
+      "name": "SUSHI: 1 piring nasi, 2 lembar nori (original), SAMBAL TEMPE: 1 pak tempe, 3 cabai merah besar, 3 cabai rawit, 3 siung bwg merah, 2 siung bwg putih"
+    },
+    {
+      "id": 9,
+      "itemId": 9,
+      "name": "2 butir telur ayam, 1/2 sdt kecap asin, 1/2 sdt gula pasir, Lembaran nori (mama suka), 💮 Campuran nasi : 1 piring nasi hangat, 1 sdm minyak wijen, 1 sdm kecap asin, 1 lembar nori di potong² kecil"
+    },
+    {
+      "id": 10,
+      "itemId": 10,
+      "name": "4 centong nasi pulen, 1 sdm cuka makan, Sedikit garam, 1 iris salmon, 1 sdm mayonais, 1 butir telur, 3 sdm abon #opsional Cocolan, 3 sdm kecap asin kokkiman"
+    },
+    {
+      "id": 11,
+      "itemId": 11,
+      "name": "5 pack udon, 2 butir telur, kocok lepas, 1 bungkus jamur shimeji coklat (bs shimeji putih/jamur kuping), 1 buah wortel, potong korek, 2 bonggol pokcoy, potong2, 5 lembar sawi putih, potong2, 1/4 butir kol/kubis, 3 butir cabe merah keriting (boleh pakai cabe rawit)"
+    },
+    {
+      "id": 12,
+      "itemId": 12,
+      "name": "4 centong nasi pulen, 1 sdm cuka makan, Sedikit garam, 1 iris salmon, 1 sdm mayonais, 1 butir telur, 3 sdm abon #opsional Cocolan, 3 sdm kecap asin kokkiman"
+    },
+    {
+      "id": 13,
+      "itemId": 13,
+      "name": "200 gr ayam cincang, 6 lembar kol, cincang, 2 batang daun bawang, cincang, 1 sdm tepung maizena, 1 sdt garam, 1 sdt gula, 1 sdt kaldu jamur, 1/2 sdt merica, 1 sdt minyak wijen, 1 sdt saus tiram, 1 sdt kecap asin, Kulit sioma/dimsum"
+    },
+    {
+      "id": 14,
+      "itemId": 14,
+      "name": "250 g dada ayam fillet, 1 sdm oyster sauce(saus tiram), secukupnya Kaldu jamur, secukupnya Lada putih, 1 sdt minyak wijen, 1 sdm soy sauce(kecap jepang) kikkoman secukupnya Garam, 2 buah telur, kocok lepas, Secukupnya Tepung terigu (untuk coating), secukupnya Bread crumbs"
+    },
+    {
+      "id": 15,
+      "itemId": 15,
+      "name": "2 buah Salmon fillet, Secukupnya Garam, Secukupnya Merica bubuk, Sedikit Olive oil untuk memanggang"
+    },
+    {
+      "id": 16,
+      "itemId": 16,
+      "name": "2 ekor lobster, 3 batang daun coriander (ketumbar), 1 sdt rosemarry kering, 1 sdm pasta bawang putih, 1 sdt bubuk cabe (optional), 3 sdm butter cair, 1 buah lemon, 1 sdt pasta jahe, Secukupnya garam, Secukupnya lada hitam bubuk"
+    },
+    {
+      "id": 17,
+      "itemId": 17,
+      "name": "250 gram Ayam fillet, potong sesuai selera dan pipihkan, 3 siung Bawang putih, haluskan, 1/2 sdt garam, 1/2 sdt Lada bubuk, 1 bungkus Tepung serba guna, secukupnya Air, 1 butir telur, 250 gram Tepung panir"
+    },
+    {
+      "id": 18,
+      "itemId": 18,
+      "name": "2 centong nasi, 1 sdm margarin, 1 genggam jagung pipil sudah di rebus, 1 batang wortel sudah di rebus, 1 batang sosis ayam, 2 sdm kornet sapi, 1/2 sdm kecap asin, 1 sdm kecap manis, 2 siung bawang putih cincang, Sejumput garam"
+    },  
+    {
+      "id": 19,
+      "itemId": 19,
+      "name": "200 g strawberry, 150 g whipped cream bubuk, 300 g air/susu cair"
+    },
+    {
+      "id": 20,
+      "itemId": 20,
+      "name": "70 gr Keju cheddar parut, 700 ml susu cair, 1 bungkus agar2 plain, 2 butir kuning telur, 150 gr gula pasir, 1/4 sdt garam, Vanili"
+    },
+    {
+      "id": 21,
+      "itemId": 21,
+      "name": "1 sachet bubuk greentea/matcha (2 sdm), 2 sdm gula, 2 sdm air panas, secukupnya whip cream, susu, secukupnya es batu, mixer/whisk"
+    },
+    {
+      "id": 22,
+      "itemId": 22,
+      "name": "1 botol sprite, 1 buah lemon,  Secukupnya daun mint, Secukupnya es batu"
+    }
+  ]
+}

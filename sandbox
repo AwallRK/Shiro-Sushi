@@ -1,0 +1,9 @@
+npx sequelize model:create --name User --attributes username:string,email:string,password:string,role:string,phoneNumber:string,address:string
+npx sequelize model:create --name Category --attributes name:string
+npx sequelize model:create --name Item --attributes name:string,description:text,price:integer,imgUrl:string,authorId:integer,categoryId:integer
+npx sequelize model:create --name Ingredient --attributes itemId:integer,name:string
+
+npx sequelize seed:generate --name SeedUser
+npx sequelize seed:generate --name SeedCategory
+npx sequelize seed:generate --name SeedItem
+npx sequelize seed:generate --name SeedIngredients
